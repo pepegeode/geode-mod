@@ -1,0 +1,33 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "zfluke.quick-level-copier",
+	"name": "Quick Level Copier",
+	"version": "v1.0.0",
+	"developer": "zFluke",
+	"description": "One-click copy for Level IDs, names, and creators from both the level page and pause menu.",
+	"settings": {
+		"copy-format": {
+			"type": "string",
+			"name": "Copy Format",
+			"description": "Choose what gets copied to your clipboard when clicking the button.",
+			"default": "ID Only",
+			"one-of": [
+				"ID Only",
+				"Name and ID",
+				"Full Info"
+			]
+		},
+		"play-sound": {
+			"type": "bool",
+			"name": "Play Sound Effect",
+			"description": "Play a confirmation sound when copying.",
+			"default": true
+		}
+	}
+}
